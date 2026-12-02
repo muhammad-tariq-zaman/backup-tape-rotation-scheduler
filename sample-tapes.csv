@@ -1,0 +1,7 @@
+tape_id,pool,last_used,uses,status
+TAPE-001,daily,2026-11-16,42,active
+TAPE-002,daily,2026-11-10,87,active
+TAPE-003,weekly,2026-11-08,55,active
+TAPE-004,weekly,2026-10-25,101,active
+TAPE-005,monthly,2026-10-01,12,active
+TAPE-006,monthly,2026-08-15,30,retired
